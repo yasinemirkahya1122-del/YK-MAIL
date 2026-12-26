@@ -41,4 +41,6 @@ Kurulum durursa programın yanında oluşan `kurulum-hata.log` dosyasına bak.
 
 Kod [MIT lisansı](LICENSE) ile yayınlanmıştır. `app-source/public/fonts` içindeki yazı tipleri (Manrope, Unbounded, JetBrains Mono) kendi lisanslarına (SIL Open Font License) tabidir.
 
-Proje sahibi: Yasin Emir Kahya
+<div align="center">
+  <sub>Developed with ❤️ by <b>Yasin Emir KAHYA</b></sub>
+</div>
