@@ -4,7 +4,7 @@ Kendi alan adınla, kendi Cloudflare hesabında çalışan e-posta sistemi. Kuru
 
 ## ⬇️ İndir
 
-**[YK MAIL'i indirmek için tıkla](https://SITE-ADRESIN-BURAYA)**
+**[YK MAIL'i indirmek için tıkla](https://ykmail.yksys.dpdns.org)**
 
 ## Neler var?
 
