@@ -25,17 +25,13 @@ Kendi alan adınla, kendi Cloudflare hesabında çalışan e-posta sistemi. Kuru
 
 1. Zip dosyasını bir klasöre çıkar.
 2. Cloudflare panelinde **Workers & Pages** sayfasını bir kez aç ve `workers.dev` alt alan adını oluştur.
-3. `main.py` dosyasını çalıştır (`py main.py`) veya varsa `YK-MAIL-Installer.exe` dosyasını aç.
+3. `YK-MAIL-Installer.exe` dosyasını aç.
 4. Sihirbazdaki adımları izle: Cloudflare girişi, alan adı seçimi, yönetici hesabı.
 5. Kurulum bitince siteni aç ve başka bir e-posta hesabından test maili gönder.
 
 > ⚠️ Seçtiğin e-posta alan adında gelen **tüm adresler** (catch-all) bu sisteme yönlendirilir.
 
 `app-source` klasörü `main.py` veya exe dosyasıyla aynı yerde durmalıdır.
-
-## Exe oluşturma
-
-`exe-yap.bat` dosyasına çift tıkla.
 
 ## Sorun giderme
 
