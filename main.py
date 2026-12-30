@@ -5,7 +5,6 @@ import re
 import secrets
 import shutil
 import subprocess
-import sys
 import threading
 import tkinter as tk
 import webbrowser
@@ -13,8 +12,8 @@ from pathlib import Path
 from tkinter import ttk, messagebox
 
 APP_TITLE = "YK MAIL Installer"
-# exe olarak çalışırken app-source, exe dosyasının yanında aranır.
-BASE = Path(sys.executable if getattr(sys, "frozen", False) else __file__).resolve().parent
+# app-source, main.py dosyasının bulunduğu klasörde aranır.
+BASE = Path(__file__).resolve().parent
 SOURCE = BASE / "app-source"
 CLI = ["npx.cmd", "--yes", "cf@1.4.0"]
 
