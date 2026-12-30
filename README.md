@@ -17,7 +17,7 @@ Kendi alan adınla, kendi Cloudflare hesabında çalışan e-posta sistemi. Kuru
 
 - Windows bilgisayar
 - [Node.js](https://nodejs.org) 22.19 veya üstü
-- [Python 3](https://www.python.org) (yalnızca `main.py` ile çalıştıracaksan; exe için gerekmez)
+- [Python 3](https://www.python.org) 
 - Cloudflare hesabı ve bu hesaba eklenmiş bir alan adı
 - E-posta için kullanılmayan bir alan adı: üzerinde başka bir e-posta hizmeti (MX/SPF kaydı) veya açık bir catch-all kuralı olmamalı
 
@@ -25,17 +25,17 @@ Kendi alan adınla, kendi Cloudflare hesabında çalışan e-posta sistemi. Kuru
 
 1. Zip dosyasını bir klasöre çıkar.
 2. Cloudflare panelinde **Workers & Pages** sayfasını bir kez aç ve `workers.dev` alt alan adını oluştur.
-3. `YK-MAIL-Installer.exe` dosyasını aç.
+3. `main.py` dosyasını aç.
 4. Sihirbazdaki adımları izle: Cloudflare girişi, alan adı seçimi, yönetici hesabı.
 5. Kurulum bitince siteni aç ve başka bir e-posta hesabından test maili gönder.
 
 > ⚠️ Seçtiğin e-posta alan adında gelen **tüm adresler** (catch-all) bu sisteme yönlendirilir.
 
-`app-source` klasörü `main.py` veya exe dosyasıyla aynı yerde durmalıdır.
+`app-source` klasörü `main.py` dosyasıyla aynı yerde durmalıdır.
 
 ## Sorun giderme
 
-Kurulum durursa programın yanında oluşan `kurulum-hata.log` dosyasına bak.
+Kurulum durursa programın yanında oluşan `kurulum-hata.log` dosyasına bakabilirsiniz.
 
 ## Lisans
 
